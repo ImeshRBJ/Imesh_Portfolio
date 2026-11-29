@@ -37,3 +37,4 @@ html[data-theme="dark"] .wordmark span,html[data-theme="dark"] .period,html[data
 .hero h1 .highlight{color:var(--ink)}.hero h1 .highlight:after{content:"";background:#b9d9f1}
 html[data-theme="dark"] .hero h1 .highlight{color:#fff}
 html[data-theme="dark"] .hero h1 .highlight:after{background:#173b66}
+html[data-theme="dark"] .contact-details a,html[data-theme="dark"] .see-more{color:#fff}
